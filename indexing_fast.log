@@ -1,0 +1,1372 @@
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+
+═══ Mevzuat Belgeleri İndeksleme 
+═══
+
+✓ 218 PDF dosyası bulundu
+
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_35380.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_35380.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_35380.md
+INFO:processing.pdf_processor:Converting 132200.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 132200.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/132200.md
+INFO:processing.pdf_processor:Converting 35374.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 35374.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/35374.md
+INFO:processing.pdf_processor:Converting 95392.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 95392.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/95392.md
+INFO:processing.pdf_processor:Converting 34136.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 34136.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/34136.md
+INFO:processing.pdf_processor:Converting 186812.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 186812.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/186812.md
+INFO:processing.pdf_processor:Converting 41482.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 41482.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/41482.md
+INFO:processing.pdf_processor:Converting 39131.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 39131.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/39131.md
+INFO:processing.pdf_processor:Converting 34821.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 34821.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/34821.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_43619.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_43619.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_43619.md
+INFO:processing.pdf_processor:Converting 28721.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 28721.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/28721.md
+INFO:processing.pdf_processor:Converting 35378.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 35378.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/35378.md
+INFO:processing.pdf_processor:Converting 170198.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 170198.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/170198.md
+INFO:processing.pdf_processor:Converting 31931.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 31931.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/31931.md
+INFO:processing.pdf_processor:Converting 44195.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 44195.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/44195.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_43577.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_43577.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_43577.md
+INFO:processing.pdf_processor:Converting 30031.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 30031.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/30031.md
+INFO:processing.pdf_processor:Converting PİYASA GÖZETİMİ VE DENETİMİ FAALİYETLERİNDE ÇALIŞACAK DENETİM ELEMANLARININ GÖREVLENDİRİLMESİNDE ESAS ALINAN TEMEL KRİTERLERE.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted PİYASA GÖZETİMİ VE DENETİMİ FAALİYETLERİNDE ÇALIŞACAK DENETİM ELEMANLARININ GÖREVLENDİRİLMESİNDE ESAS ALINAN TEMEL KRİTERLERE.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/PİYASA GÖZETİMİ VE DENETİMİ FAALİYETLERİNDE ÇALIŞACAK DENETİM ELEMANLARININ GÖREVLENDİRİLMESİNDE ESAS ALINAN TEMEL KRİTERLERE.md
+INFO:processing.pdf_processor:Converting 160894.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 160894.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/160894.md
+INFO:processing.pdf_processor:Converting 27642.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 27642.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/27642.md
+INFO:processing.pdf_processor:Converting 39240.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 39240.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/39240.md
+INFO:processing.pdf_processor:Converting İHRACATTA KOTA VE TARİFE KONTENJANI BELİRLENMESİ.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted İHRACATTA KOTA VE TARİFE KONTENJANI BELİRLENMESİ.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/İHRACATTA KOTA VE TARİFE KONTENJANI BELİRLENMESİ.md
+INFO:processing.pdf_processor:Converting 104990.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 104990.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/104990.md
+INFO:processing.pdf_processor:Converting 167020.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 167020.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/167020.md
+INFO:processing.pdf_processor:Converting 43994.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 43994.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/43994.md
+INFO:processing.pdf_processor:Converting 105398.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 105398.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/105398.md
+INFO:processing.pdf_processor:Converting 35056.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 35056.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/35056.md
+INFO:processing.pdf_processor:Converting 139705.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 139705.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/139705.md
+INFO:processing.pdf_processor:Converting 44193.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 44193.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/44193.md
+INFO:processing.pdf_processor:Converting 191054.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 191054.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/191054.md
+INFO:processing.pdf_processor:Converting 202420.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 202420.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/202420.md
+INFO:processing.pdf_processor:Converting 28309.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 28309.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/28309.md
+INFO:processing.pdf_processor:Converting 32425.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 32425.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/32425.md
+INFO:processing.pdf_processor:Converting 41396.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 41396.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/41396.md
+INFO:processing.pdf_processor:Converting 179202.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 179202.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/179202.md
+INFO:processing.pdf_processor:Converting 35037.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 35037.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/35037.md
+INFO:processing.pdf_processor:Converting 43295.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 43295.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/43295.md
+INFO:processing.pdf_processor:Converting 32121.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 32121.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/32121.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_42846.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_42846.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_42846.md
+INFO:processing.pdf_processor:Converting TÜRKİYE İHRACATÇILAR MECLİSİ VE İHRACATÇI BİRLİKLERİ İNSAN KAYNAKLARI.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted TÜRKİYE İHRACATÇILAR MECLİSİ VE İHRACATÇI BİRLİKLERİ İNSAN KAYNAKLARI.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/TÜRKİYE İHRACATÇILAR MECLİSİ VE İHRACATÇI BİRLİKLERİ İNSAN KAYNAKLARI.md
+INFO:processing.pdf_processor:Converting 179204.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 179204.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/179204.md
+INFO:processing.pdf_processor:Converting 42936.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 42936.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/42936.md
+INFO:processing.pdf_processor:Converting 155879.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 155879.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/155879.md
+INFO:processing.pdf_processor:Converting 191318.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 191318.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/191318.md
+INFO:processing.pdf_processor:Converting 45258.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 45258.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/45258.md
+INFO:processing.pdf_processor:Converting 191234.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 191234.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/191234.md
+INFO:processing.pdf_processor:Converting 74185.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 74185.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/74185.md
+INFO:processing.pdf_processor:Converting 147397.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 147397.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/147397.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_43575.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_43575.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_43575.md
+INFO:processing.pdf_processor:Converting 24542.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 24542.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/24542.md
+INFO:processing.pdf_processor:Converting 44186.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 44186.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/44186.md
+INFO:processing.pdf_processor:Converting 32099.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 32099.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/32099.md
+INFO:processing.pdf_processor:Converting 34497.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 34497.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/34497.md
+INFO:processing.pdf_processor:Converting 31991.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 31991.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/31991.md
+INFO:processing.pdf_processor:Converting 57387.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 57387.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/57387.md
+INFO:processing.pdf_processor:Converting 185613.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 185613.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/185613.md
+INFO:processing.pdf_processor:Converting 27774.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 27774.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/27774.md
+INFO:processing.pdf_processor:Converting 32485.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 32485.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/32485.md
+INFO:processing.pdf_processor:Converting 185612.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 185612.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/185612.md
+INFO:processing.pdf_processor:Converting 83003.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 83003.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/83003.md
+INFO:processing.pdf_processor:Converting 36451.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 36451.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/36451.md
+INFO:processing.pdf_processor:Converting 42395.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 42395.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/42395.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_41156.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_41156.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_41156.md
+INFO:processing.pdf_processor:Converting 186884.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 186884.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/186884.md
+INFO:processing.pdf_processor:Converting 185611.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 185611.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/185611.md
+INFO:processing.pdf_processor:Converting DÜNYA TİCARET ÖRGÜTÜ KURULUŞ ANLAŞMASININ EKİNDE YER ALAN.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted DÜNYA TİCARET ÖRGÜTÜ KURULUŞ ANLAŞMASININ EKİNDE YER ALAN.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/DÜNYA TİCARET ÖRGÜTÜ KURULUŞ ANLAŞMASININ EKİNDE YER ALAN.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_44246.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_44246.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_44246.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_42310.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_42310.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_42310.md
+INFO:processing.pdf_processor:Converting 33024.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 33024.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/33024.md
+INFO:processing.pdf_processor:Converting 34900.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 34900.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/34900.md
+INFO:processing.pdf_processor:Converting 143260.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 143260.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/143260.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_43734.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_43734.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_43734.md
+INFO:processing.pdf_processor:Converting 43560.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 43560.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/43560.md
+INFO:processing.pdf_processor:Converting 36191.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 36191.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/36191.md
+INFO:processing.pdf_processor:Converting 34916.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 34916.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/34916.md
+INFO:processing.pdf_processor:Converting 30066.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 30066.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/30066.md
+INFO:processing.pdf_processor:Converting 193465.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 193465.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/193465.md
+INFO:processing.pdf_processor:Converting 26692.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 26692.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/26692.md
+INFO:processing.pdf_processor:Converting 27361.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 27361.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/27361.md
+INFO:processing.pdf_processor:Converting 28322.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 28322.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/28322.md
+INFO:processing.pdf_processor:Converting 33344.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 33344.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/33344.md
+INFO:processing.pdf_processor:Converting 37816.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 37816.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/37816.md
+INFO:processing.pdf_processor:Converting 161004.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 161004.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/161004.md
+INFO:processing.pdf_processor:Converting 44198.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 44198.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/44198.md
+INFO:processing.pdf_processor:Converting 43469.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 43469.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/43469.md
+INFO:processing.pdf_processor:Converting 154204.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 154204.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/154204.md
+INFO:processing.pdf_processor:Converting İTHALATTA KORUNMA ÖNLEMLERİ YÖNETMELİĞİ.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted İTHALATTA KORUNMA ÖNLEMLERİ YÖNETMELİĞİ.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/İTHALATTA KORUNMA ÖNLEMLERİ YÖNETMELİĞİ.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_35024.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_35024.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_35024.md
+INFO:processing.pdf_processor:Converting 184569.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 184569.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/184569.md
+INFO:processing.pdf_processor:Converting 25737.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 25737.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/25737.md
+INFO:processing.pdf_processor:Converting 43596.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 43596.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/43596.md
+INFO:processing.pdf_processor:Converting 32403.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 32403.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/32403.md
+INFO:processing.pdf_processor:Converting 179205.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 179205.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/179205.md
+INFO:processing.pdf_processor:Converting 27343.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 27343.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/27343.md
+INFO:processing.pdf_processor:Converting 44083.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 44083.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/44083.md
+INFO:processing.pdf_processor:Converting 29072.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 29072.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/29072.md
+INFO:processing.pdf_processor:Converting 135730.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 135730.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/135730.md
+INFO:processing.pdf_processor:Converting 163195.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 163195.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/163195.md
+INFO:processing.pdf_processor:Converting 26151.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 26151.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/26151.md
+INFO:processing.pdf_processor:Converting 41786.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 41786.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/41786.md
+INFO:processing.pdf_processor:Converting 72475.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 72475.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/72475.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_43996.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_43996.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_43996.md
+INFO:processing.pdf_processor:Converting 41064.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 41064.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/41064.md
+INFO:processing.pdf_processor:Converting 137671.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 137671.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/137671.md
+INFO:processing.pdf_processor:Converting 159747.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 159747.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/159747.md
+INFO:processing.pdf_processor:Converting 28500.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 28500.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/28500.md
+INFO:processing.pdf_processor:Converting 75482.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 75482.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/75482.md
+INFO:processing.pdf_processor:Converting 154203.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 154203.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/154203.md
+INFO:processing.pdf_processor:Converting 159746.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 159746.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/159746.md
+INFO:processing.pdf_processor:Converting İHRACAT YÖNETMELİĞİ.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted İHRACAT YÖNETMELİĞİ.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/İHRACAT YÖNETMELİĞİ.md
+INFO:processing.pdf_processor:Converting 42134.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 42134.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/42134.md
+INFO:processing.pdf_processor:Converting 33180.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 33180.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/33180.md
+INFO:processing.pdf_processor:Converting 173073.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 173073.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/173073.md
+INFO:processing.pdf_processor:Converting 163547.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 163547.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/163547.md
+INFO:processing.pdf_processor:Converting 142586.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 142586.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/142586.md
+INFO:processing.pdf_processor:Converting 31715.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 31715.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/31715.md
+INFO:processing.pdf_processor:Converting 151354.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 151354.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/151354.md
+INFO:processing.pdf_processor:Converting 29029.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 29029.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/29029.md
+INFO:processing.pdf_processor:Converting 173025.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 173025.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/173025.md
+INFO:processing.pdf_processor:Converting 40200.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 40200.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/40200.md
+INFO:processing.pdf_processor:Converting 198729.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 198729.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/198729.md
+INFO:processing.pdf_processor:Converting 143291.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 143291.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/143291.md
+INFO:processing.pdf_processor:Converting 27720.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 27720.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/27720.md
+INFO:processing.pdf_processor:Converting 95394.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 95394.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/95394.md
+INFO:processing.pdf_processor:Converting 190996.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 190996.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/190996.md
+INFO:processing.pdf_processor:Converting 159983.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 159983.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/159983.md
+INFO:processing.pdf_processor:Converting 41348.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 41348.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/41348.md
+INFO:processing.pdf_processor:Converting 28241.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 28241.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/28241.md
+INFO:processing.pdf_processor:Converting 24497.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 24497.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/24497.md
+INFO:processing.pdf_processor:Converting 34867.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 34867.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/34867.md
+INFO:processing.pdf_processor:Converting 191415.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 191415.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/191415.md
+INFO:processing.pdf_processor:Converting 40707.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 40707.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/40707.md
+INFO:processing.pdf_processor:Converting 163746.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 163746.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/163746.md
+INFO:processing.pdf_processor:Converting 184570.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 184570.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/184570.md
+INFO:processing.pdf_processor:Converting 180058.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 180058.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/180058.md
+INFO:processing.pdf_processor:Converting 42879.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 42879.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/42879.md
+INFO:processing.pdf_processor:Converting 25946.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 25946.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/25946.md
+INFO:processing.pdf_processor:Converting 129418.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 129418.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/129418.md
+INFO:processing.pdf_processor:Converting İTHALATTA HAKSIZ REKABETİN ÖNLENMESİ HAKKINDA YÖNETMELİK.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted İTHALATTA HAKSIZ REKABETİN ÖNLENMESİ HAKKINDA YÖNETMELİK.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/İTHALATTA HAKSIZ REKABETİN ÖNLENMESİ HAKKINDA YÖNETMELİK.md
+INFO:processing.pdf_processor:Converting 29633.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 29633.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/29633.md
+INFO:processing.pdf_processor:Converting 41520.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 41520.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/41520.md
+INFO:processing.pdf_processor:Converting KAMU İDARELERİNİN DENETİM ELEMANLARINCA YAPILACAK TESPİTLER HAKKINDA YÖNETMELİK.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted KAMU İDARELERİNİN DENETİM ELEMANLARINCA YAPILACAK TESPİTLER HAKKINDA YÖNETMELİK.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/KAMU İDARELERİNİN DENETİM ELEMANLARINCA YAPILACAK TESPİTLER HAKKINDA YÖNETMELİK.md
+INFO:processing.pdf_processor:Converting 142640.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 142640.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/142640.md
+INFO:processing.pdf_processor:Converting 41319.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 41319.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/41319.md
+INFO:processing.pdf_processor:Converting 190492.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 190492.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/190492.md
+INFO:processing.pdf_processor:Converting 143261.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 143261.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/143261.md
+INFO:processing.pdf_processor:Converting 26870.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 26870.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/26870.md
+INFO:processing.pdf_processor:Converting 43993.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 43993.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/43993.md
+INFO:processing.pdf_processor:Converting 155701.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 155701.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/155701.md
+INFO:processing.pdf_processor:Converting TÜRKİYE ESNAF VE SANATKARLAR.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted TÜRKİYE ESNAF VE SANATKARLAR.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/TÜRKİYE ESNAF VE SANATKARLAR.md
+INFO:processing.pdf_processor:Converting 75370.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 75370.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/75370.md
+INFO:processing.pdf_processor:Converting 147142.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 147142.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/147142.md
+INFO:processing.pdf_processor:Converting 34702.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 34702.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/34702.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_43592.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_43592.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_43592.md
+INFO:processing.pdf_processor:Converting 35377.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 35377.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/35377.md
+INFO:processing.pdf_processor:Converting GÜMRÜK LABORATUVARLARININ FAALİYETLERİ HAKKINDA YÖNETMELİK.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted GÜMRÜK LABORATUVARLARININ FAALİYETLERİ HAKKINDA YÖNETMELİK.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/GÜMRÜK LABORATUVARLARININ FAALİYETLERİ HAKKINDA YÖNETMELİK.md
+INFO:processing.pdf_processor:Converting 173101.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 173101.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/173101.md
+INFO:processing.pdf_processor:Converting 46009.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 46009.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/46009.md
+INFO:processing.pdf_processor:Converting 82370.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 82370.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/82370.md
+INFO:processing.pdf_processor:Converting 42536.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 42536.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/42536.md
+INFO:processing.pdf_processor:Converting 43561.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 43561.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/43561.md
+INFO:processing.pdf_processor:Converting 159707.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 159707.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/159707.md
+INFO:processing.pdf_processor:Converting 41400.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 41400.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/41400.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_41558.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_41558.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_41558.md
+INFO:processing.pdf_processor:Converting 41383.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 41383.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/41383.md
+INFO:processing.pdf_processor:Converting 163198.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 163198.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/163198.md
+INFO:processing.pdf_processor:Converting 27711.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 27711.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/27711.md
+INFO:processing.pdf_processor:Converting 32229.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 32229.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/32229.md
+INFO:processing.pdf_processor:Converting 167038.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 167038.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/167038.md
+INFO:processing.pdf_processor:Converting 30058.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 30058.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/30058.md
+INFO:processing.pdf_processor:Converting 33156.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 33156.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/33156.md
+INFO:processing.pdf_processor:Converting 193450.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 193450.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/193450.md
+INFO:processing.pdf_processor:Converting 31533.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 31533.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/31533.md
+INFO:processing.pdf_processor:Converting 40530.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 40530.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/40530.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_35736.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_35736.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_35736.md
+INFO:processing.pdf_processor:Converting 41742.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 41742.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/41742.md
+INFO:processing.pdf_processor:Converting 69560.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 69560.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/69560.md
+INFO:processing.pdf_processor:Converting 177110.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 177110.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/177110.md
+INFO:processing.pdf_processor:Converting 35646.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 35646.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/35646.md
+INFO:processing.pdf_processor:Converting 38569.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 38569.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/38569.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_41559.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_41559.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_41559.md
+INFO:processing.pdf_processor:Converting 187105.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 187105.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/187105.md
+INFO:processing.pdf_processor:Converting 37119.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 37119.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/37119.md
+INFO:processing.pdf_processor:Converting 33525.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 33525.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/33525.md
+INFO:processing.pdf_processor:Converting 35400.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 35400.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/35400.md
+INFO:processing.pdf_processor:Converting 187722.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 187722.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/187722.md
+INFO:processing.pdf_processor:Converting 28720.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 28720.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/28720.md
+INFO:processing.pdf_processor:Converting 203398.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 203398.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/203398.md
+INFO:processing.pdf_processor:Converting 36987.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 36987.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/36987.md
+INFO:processing.pdf_processor:Converting 29445.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 29445.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/29445.md
+INFO:processing.pdf_processor:Converting 33448.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 33448.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/33448.md
+INFO:processing.pdf_processor:Converting 28245.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 28245.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/28245.md
+INFO:processing.pdf_processor:Converting 27188.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 27188.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/27188.md
+INFO:processing.pdf_processor:Converting 34576.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 34576.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/34576.md
+INFO:processing.pdf_processor:Converting 95393.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 95393.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/95393.md
+INFO:processing.pdf_processor:Converting GÜMRÜK MÜSTEŞARLIĞI GÜMRÜK MÜFETTİŞ YARDIMCILIĞI İLE GENEL.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted GÜMRÜK MÜSTEŞARLIĞI GÜMRÜK MÜFETTİŞ YARDIMCILIĞI İLE GENEL.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/GÜMRÜK MÜSTEŞARLIĞI GÜMRÜK MÜFETTİŞ YARDIMCILIĞI İLE GENEL.md
+INFO:processing.pdf_processor:Converting 27256.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 27256.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/27256.md
+INFO:processing.pdf_processor:Converting 58248.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 58248.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/58248.md
+INFO:processing.pdf_processor:Converting 27757.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 27757.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/27757.md
+INFO:processing.pdf_processor:Converting 33668.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 33668.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/33668.md
+INFO:processing.pdf_processor:Converting 38702.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 38702.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/38702.md
+INFO:processing.pdf_processor:Converting 83634.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 83634.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/83634.md
+INFO:processing.pdf_processor:Converting 204005.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 204005.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/204005.md
+INFO:processing.pdf_processor:Converting 43559.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 43559.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/43559.md
+INFO:processing.pdf_processor:Converting 39273.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 39273.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/39273.md
+INFO:processing.pdf_processor:Converting 28416.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 28416.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/28416.md
+INFO:processing.pdf_processor:Converting 161074.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 161074.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/161074.md
+INFO:processing.pdf_processor:Converting 40954.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 40954.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/40954.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_44231.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_44231.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_44231.md
+INFO:processing.pdf_processor:Converting kms.kaysis.gov.tr_Home_Goster_35402.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted kms.kaysis.gov.tr_Home_Goster_35402.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/kms.kaysis.gov.tr_Home_Goster_35402.md
+INFO:processing.pdf_processor:Converting 151059.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 151059.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/151059.md
+INFO:processing.pdf_processor:Converting 183739.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 183739.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/183739.md
+INFO:processing.pdf_processor:Converting 43609.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 43609.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/43609.md
+INFO:processing.pdf_processor:Converting 26949.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 26949.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/26949.md
+INFO:processing.pdf_processor:Converting 185614.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 185614.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/185614.md
+INFO:processing.pdf_processor:Converting 42177.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 42177.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/42177.md
+INFO:processing.pdf_processor:Converting İTHALATTA GÖZETİM UYGULANMASI YÖNETMELİĞİ.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted İTHALATTA GÖZETİM UYGULANMASI YÖNETMELİĞİ.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/İTHALATTA GÖZETİM UYGULANMASI YÖNETMELİĞİ.md
+INFO:processing.pdf_processor:Converting 175794.pdf to Markdown...
+INFO:processing.pdf_processor:Successfully converted 175794.pdf
+INFO:processing.pdf_processor:Saved markdown to data/markdown/175794.md
+✓ 218 belge işlendi
+
+INFO:processing.reference_extractor:Extracted 37 references from kms.kaysis.gov.tr_Home_Goster_35380
+INFO:processing.reference_extractor:Extracted 42 references from 132200
+INFO:processing.reference_extractor:Extracted 18 references from 35374
+INFO:processing.reference_extractor:Extracted 20 references from 95392
+INFO:processing.reference_extractor:Extracted 14 references from 34136
+INFO:processing.reference_extractor:Extracted 78 references from 186812
+INFO:processing.reference_extractor:Extracted 14 references from 41482
+INFO:processing.reference_extractor:Extracted 42 references from 39131
+INFO:processing.reference_extractor:Extracted 22 references from 34821
+INFO:processing.reference_extractor:Extracted 8 references from kms.kaysis.gov.tr_Home_Goster_43619
+INFO:processing.reference_extractor:Extracted 785 references from 28721
+INFO:processing.reference_extractor:Extracted 28 references from 35378
+INFO:processing.reference_extractor:Extracted 16 references from 170198
+INFO:processing.reference_extractor:Extracted 46 references from 31931
+INFO:processing.reference_extractor:Extracted 20 references from 44195
+INFO:processing.reference_extractor:Extracted 7 references from kms.kaysis.gov.tr_Home_Goster_43577
+INFO:processing.reference_extractor:Extracted 116 references from 30031
+INFO:processing.reference_extractor:Extracted 6 references from PİYASA GÖZETİMİ VE DENETİMİ FAALİYETLERİNDE ÇALIŞACAK DENETİM ELEMANLARININ GÖREVLENDİRİLMESİNDE ESAS ALINAN TEMEL KRİTERLERE
+INFO:processing.reference_extractor:Extracted 16 references from 160894
+INFO:processing.reference_extractor:Extracted 20 references from 27642
+INFO:processing.reference_extractor:Extracted 27 references from 39240
+INFO:processing.reference_extractor:Extracted 25 references from İHRACATTA KOTA VE TARİFE KONTENJANI BELİRLENMESİ
+INFO:processing.reference_extractor:Extracted 9 references from 104990
+INFO:processing.reference_extractor:Extracted 14 references from 167020
+INFO:processing.reference_extractor:Extracted 13 references from 43994
+INFO:processing.reference_extractor:Extracted 9 references from 105398
+INFO:processing.reference_extractor:Extracted 35 references from 35056
+INFO:processing.reference_extractor:Extracted 82 references from 139705
+INFO:processing.reference_extractor:Extracted 20 references from 44193
+INFO:processing.reference_extractor:Extracted 0 references from 191054
+INFO:processing.reference_extractor:Extracted 20 references from 202420
+INFO:processing.reference_extractor:Extracted 31 references from 28309
+INFO:processing.reference_extractor:Extracted 407 references from 32425
+INFO:processing.reference_extractor:Extracted 17 references from 41396
+INFO:processing.reference_extractor:Extracted 16 references from 179202
+INFO:processing.reference_extractor:Extracted 112 references from 35037
+INFO:processing.reference_extractor:Extracted 27 references from 43295
+INFO:processing.reference_extractor:Extracted 158 references from 32121
+INFO:processing.reference_extractor:Extracted 20 references from kms.kaysis.gov.tr_Home_Goster_42846
+INFO:processing.reference_extractor:Extracted 47 references from TÜRKİYE İHRACATÇILAR MECLİSİ VE İHRACATÇI BİRLİKLERİ İNSAN KAYNAKLARI
+INFO:processing.reference_extractor:Extracted 21 references from 179204
+INFO:processing.reference_extractor:Extracted 11 references from 42936
+INFO:processing.reference_extractor:Extracted 22 references from 155879
+INFO:processing.reference_extractor:Extracted 0 references from 191318
+INFO:processing.reference_extractor:Extracted 13 references from 45258
+INFO:processing.reference_extractor:Extracted 0 references from 191234
+INFO:processing.reference_extractor:Extracted 32 references from 74185
+INFO:processing.reference_extractor:Extracted 19 references from 147397
+INFO:processing.reference_extractor:Extracted 10 references from kms.kaysis.gov.tr_Home_Goster_43575
+INFO:processing.reference_extractor:Extracted 4 references from 24542
+INFO:processing.reference_extractor:Extracted 12 references from 44186
+INFO:processing.reference_extractor:Extracted 69 references from 32099
+INFO:processing.reference_extractor:Extracted 50 references from 34497
+INFO:processing.reference_extractor:Extracted 52 references from 31991
+INFO:processing.reference_extractor:Extracted 18 references from 57387
+INFO:processing.reference_extractor:Extracted 27 references from 185613
+INFO:processing.reference_extractor:Extracted 144 references from 27774
+INFO:processing.reference_extractor:Extracted 2 references from 32485
+INFO:processing.reference_extractor:Extracted 21 references from 185612
+INFO:processing.reference_extractor:Extracted 6 references from 83003
+INFO:processing.reference_extractor:Extracted 62 references from 36451
+INFO:processing.reference_extractor:Extracted 58 references from 42395
+INFO:processing.reference_extractor:Extracted 14 references from kms.kaysis.gov.tr_Home_Goster_41156
+INFO:processing.reference_extractor:Extracted 14 references from 186884
+INFO:processing.reference_extractor:Extracted 18 references from 185611
+INFO:processing.reference_extractor:Extracted 26 references from DÜNYA TİCARET ÖRGÜTÜ KURULUŞ ANLAŞMASININ EKİNDE YER ALAN
+INFO:processing.reference_extractor:Extracted 10 references from kms.kaysis.gov.tr_Home_Goster_44246
+INFO:processing.reference_extractor:Extracted 17 references from kms.kaysis.gov.tr_Home_Goster_42310
+INFO:processing.reference_extractor:Extracted 34 references from 33024
+INFO:processing.reference_extractor:Extracted 16 references from 34900
+INFO:processing.reference_extractor:Extracted 26 references from 143260
+INFO:processing.reference_extractor:Extracted 9 references from kms.kaysis.gov.tr_Home_Goster_43734
+INFO:processing.reference_extractor:Extracted 20 references from 43560
+INFO:processing.reference_extractor:Extracted 74 references from 36191
+INFO:processing.reference_extractor:Extracted 30 references from 34916
+INFO:processing.reference_extractor:Extracted 29 references from 30066
+INFO:processing.reference_extractor:Extracted 31 references from 193465
+INFO:processing.reference_extractor:Extracted 99 references from 26692
+INFO:processing.reference_extractor:Extracted 93 references from 27361
+INFO:processing.reference_extractor:Extracted 61 references from 28322
+INFO:processing.reference_extractor:Extracted 15 references from 33344
+INFO:processing.reference_extractor:Extracted 76 references from 37816
+INFO:processing.reference_extractor:Extracted 0 references from 161004
+INFO:processing.reference_extractor:Extracted 10 references from 44198
+INFO:processing.reference_extractor:Extracted 68 references from 43469
+INFO:processing.reference_extractor:Extracted 8 references from 154204
+INFO:processing.reference_extractor:Extracted 38 references from İTHALATTA KORUNMA ÖNLEMLERİ YÖNETMELİĞİ
+INFO:processing.reference_extractor:Extracted 36 references from kms.kaysis.gov.tr_Home_Goster_35024
+INFO:processing.reference_extractor:Extracted 10 references from 184569
+INFO:processing.reference_extractor:Extracted 34 references from 25737
+INFO:processing.reference_extractor:Extracted 15 references from 43596
+INFO:processing.reference_extractor:Extracted 24 references from 32403
+INFO:processing.reference_extractor:Extracted 9 references from 179205
+INFO:processing.reference_extractor:Extracted 331 references from 27343
+INFO:processing.reference_extractor:Extracted 10 references from 44083
+INFO:processing.reference_extractor:Extracted 21 references from 29072
+INFO:processing.reference_extractor:Extracted 30 references from 135730
+INFO:processing.reference_extractor:Extracted 19 references from 163195
+INFO:processing.reference_extractor:Extracted 33 references from 26151
+INFO:processing.reference_extractor:Extracted 35 references from 41786
+INFO:processing.reference_extractor:Extracted 17 references from 72475
+INFO:processing.reference_extractor:Extracted 10 references from kms.kaysis.gov.tr_Home_Goster_43996
+INFO:processing.reference_extractor:Extracted 16 references from 41064
+INFO:processing.reference_extractor:Extracted 15 references from 137671
+INFO:processing.reference_extractor:Extracted 27 references from 159747
+INFO:processing.reference_extractor:Extracted 34 references from 28500
+INFO:processing.reference_extractor:Extracted 12 references from 75482
+INFO:processing.reference_extractor:Extracted 8 references from 154203
+INFO:processing.reference_extractor:Extracted 15 references from 159746
+INFO:processing.reference_extractor:Extracted 12 references from İHRACAT YÖNETMELİĞİ
+INFO:processing.reference_extractor:Extracted 103 references from 42134
+INFO:processing.reference_extractor:Extracted 85 references from 33180
+INFO:processing.reference_extractor:Extracted 31 references from 173073
+INFO:processing.reference_extractor:Extracted 18 references from 163547
+INFO:processing.reference_extractor:Extracted 24 references from 142586
+INFO:processing.reference_extractor:Extracted 41 references from 31715
+INFO:processing.reference_extractor:Extracted 16 references from 151354
+INFO:processing.reference_extractor:Extracted 62 references from 29029
+INFO:processing.reference_extractor:Extracted 7 references from 173025
+INFO:processing.reference_extractor:Extracted 17 references from 40200
+INFO:processing.reference_extractor:Extracted 18 references from 198729
+INFO:processing.reference_extractor:Extracted 227 references from 143291
+INFO:processing.reference_extractor:Extracted 158 references from 27720
+INFO:processing.reference_extractor:Extracted 15 references from 95394
+INFO:processing.reference_extractor:Extracted 6 references from 190996
+INFO:processing.reference_extractor:Extracted 7 references from 159983
+INFO:processing.reference_extractor:Extracted 11 references from 41348
+INFO:processing.reference_extractor:Extracted 76 references from 28241
+INFO:processing.reference_extractor:Extracted 6 references from 24497
+INFO:processing.reference_extractor:Extracted 138 references from 34867
+INFO:processing.reference_extractor:Extracted 9 references from 191415
+INFO:processing.reference_extractor:Extracted 21 references from 40707
+INFO:processing.reference_extractor:Extracted 80 references from 163746
+INFO:processing.reference_extractor:Extracted 22 references from 184570
+INFO:processing.reference_extractor:Extracted 31 references from 180058
+INFO:processing.reference_extractor:Extracted 30 references from 42879
+INFO:processing.reference_extractor:Extracted 39 references from 25946
+INFO:processing.reference_extractor:Extracted 18 references from 129418
+INFO:processing.reference_extractor:Extracted 65 references from İTHALATTA HAKSIZ REKABETİN ÖNLENMESİ HAKKINDA YÖNETMELİK
+INFO:processing.reference_extractor:Extracted 59 references from 29633
+INFO:processing.reference_extractor:Extracted 32 references from 41520
+INFO:processing.reference_extractor:Extracted 8 references from KAMU İDARELERİNİN DENETİM ELEMANLARINCA YAPILACAK TESPİTLER HAKKINDA YÖNETMELİK
+INFO:processing.reference_extractor:Extracted 19 references from 142640
+INFO:processing.reference_extractor:Extracted 7 references from 41319
+INFO:processing.reference_extractor:Extracted 28 references from 190492
+INFO:processing.reference_extractor:Extracted 9 references from 143261
+INFO:processing.reference_extractor:Extracted 38 references from 26870
+INFO:processing.reference_extractor:Extracted 20 references from 43993
+INFO:processing.reference_extractor:Extracted 0 references from 155701
+INFO:processing.reference_extractor:Extracted 27 references from TÜRKİYE ESNAF VE SANATKARLAR
+INFO:processing.reference_extractor:Extracted 25 references from 75370
+INFO:processing.reference_extractor:Extracted 19 references from 147142
+INFO:processing.reference_extractor:Extracted 31 references from 34702
+INFO:processing.reference_extractor:Extracted 11 references from kms.kaysis.gov.tr_Home_Goster_43592
+INFO:processing.reference_extractor:Extracted 43 references from 35377
+INFO:processing.reference_extractor:Extracted 14 references from GÜMRÜK LABORATUVARLARININ FAALİYETLERİ HAKKINDA YÖNETMELİK
+INFO:processing.reference_extractor:Extracted 21 references from 173101
+INFO:processing.reference_extractor:Extracted 16 references from 46009
+INFO:processing.reference_extractor:Extracted 61 references from 82370
+INFO:processing.reference_extractor:Extracted 27 references from 42536
+INFO:processing.reference_extractor:Extracted 11 references from 43561
+INFO:processing.reference_extractor:Extracted 0 references from 159707
+INFO:processing.reference_extractor:Extracted 25 references from 41400
+INFO:processing.reference_extractor:Extracted 12 references from kms.kaysis.gov.tr_Home_Goster_41558
+INFO:processing.reference_extractor:Extracted 59 references from 41383
+INFO:processing.reference_extractor:Extracted 26 references from 163198
+INFO:processing.reference_extractor:Extracted 240 references from 27711
+INFO:processing.reference_extractor:Extracted 50 references from 32229
+INFO:processing.reference_extractor:Extracted 22 references from 167038
+INFO:processing.reference_extractor:Extracted 35 references from 30058
+INFO:processing.reference_extractor:Extracted 118 references from 33156
+INFO:processing.reference_extractor:Extracted 38 references from 193450
+INFO:processing.reference_extractor:Extracted 330 references from 31533
+INFO:processing.reference_extractor:Extracted 22 references from 40530
+INFO:processing.reference_extractor:Extracted 39 references from kms.kaysis.gov.tr_Home_Goster_35736
+INFO:processing.reference_extractor:Extracted 51 references from 41742
+INFO:processing.reference_extractor:Extracted 14 references from 69560
+INFO:processing.reference_extractor:Extracted 58 references from 177110
+INFO:processing.reference_extractor:Extracted 21 references from 35646
+INFO:processing.reference_extractor:Extracted 10 references from 38569
+INFO:processing.reference_extractor:Extracted 17 references from kms.kaysis.gov.tr_Home_Goster_41559
+INFO:processing.reference_extractor:Extracted 11 references from 187105
+INFO:processing.reference_extractor:Extracted 63 references from 37119
+INFO:processing.reference_extractor:Extracted 99 references from 33525
+INFO:processing.reference_extractor:Extracted 31 references from 35400
+INFO:processing.reference_extractor:Extracted 0 references from 187722
+INFO:processing.reference_extractor:Extracted 68 references from 28720
+INFO:processing.reference_extractor:Extracted 25 references from 203398
+INFO:processing.reference_extractor:Extracted 34 references from 36987
+INFO:processing.reference_extractor:Extracted 1327 references from 29445
+INFO:processing.reference_extractor:Extracted 147 references from 33448
+INFO:processing.reference_extractor:Extracted 1056 references from 28245
+INFO:processing.reference_extractor:Extracted 151 references from 27188
+INFO:processing.reference_extractor:Extracted 201 references from 34576
+INFO:processing.reference_extractor:Extracted 30 references from 95393
+INFO:processing.reference_extractor:Extracted 19 references from GÜMRÜK MÜSTEŞARLIĞI GÜMRÜK MÜFETTİŞ YARDIMCILIĞI İLE GENEL
+INFO:processing.reference_extractor:Extracted 37 references from 27256
+INFO:processing.reference_extractor:Extracted 4 references from 58248
+INFO:processing.reference_extractor:Extracted 74 references from 27757
+INFO:processing.reference_extractor:Extracted 19 references from 33668
+INFO:processing.reference_extractor:Extracted 16 references from 38702
+INFO:processing.reference_extractor:Extracted 6 references from 83634
+INFO:processing.reference_extractor:Extracted 26 references from 204005
+INFO:processing.reference_extractor:Extracted 12 references from 43559
+INFO:processing.reference_extractor:Extracted 88 references from 39273
+INFO:processing.reference_extractor:Extracted 454 references from 28416
+INFO:processing.reference_extractor:Extracted 13 references from 161074
+INFO:processing.reference_extractor:Extracted 25 references from 40954
+INFO:processing.reference_extractor:Extracted 7 references from kms.kaysis.gov.tr_Home_Goster_44231
+INFO:processing.reference_extractor:Extracted 26 references from kms.kaysis.gov.tr_Home_Goster_35402
+INFO:processing.reference_extractor:Extracted 24 references from 151059
+INFO:processing.reference_extractor:Extracted 11 references from 183739
+INFO:processing.reference_extractor:Extracted 9 references from 43609
+INFO:processing.reference_extractor:Extracted 283 references from 26949
+INFO:processing.reference_extractor:Extracted 14 references from 185614
+INFO:processing.reference_extractor:Extracted 35 references from 42177
+INFO:processing.reference_extractor:Extracted 29 references from İTHALATTA GÖZETİM UYGULANMASI YÖNETMELİĞİ
+INFO:processing.reference_extractor:Extracted 13 references from 175794
+✓ 12287 referans bulundu
+
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 34 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 2 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 2 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 27 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 88 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 17 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 313 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 34 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 53 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 8 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 20 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 42 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 1 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.text_chunker:Found 2 structural sections
+INFO:processing.text_chunker:Created 133 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 49 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 13 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 66 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 39 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 1 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 36 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 1 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 24 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 20 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 24 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 18 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 14 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 10 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.text_chunker:Found 9 structural sections
+INFO:processing.text_chunker:Created 45 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 8 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 19 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 10 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 45 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 13 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.text_chunker:Found 9 structural sections
+INFO:processing.text_chunker:Created 13 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 8 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 13 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 41 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 18 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 8 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 26 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 18 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 23 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 19 chunks from document
+INFO:processing.text_chunker:Found 8 structural sections
+INFO:processing.text_chunker:Created 14 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 23 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 18 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 193 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 8 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 2 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 31 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 40 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 106 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 20 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 16 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 32 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 8 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 39 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 17 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 28 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 44 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 16 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 14 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 411 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 24 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 16 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 10 chunks from document
+INFO:processing.text_chunker:Found 4 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 394 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 40 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 22 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 21 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 20 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 63 chunks from document
+INFO:processing.text_chunker:Found 5 structural sections
+INFO:processing.text_chunker:Created 421 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 14 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 93 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 30 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 21 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 18 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 14 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 18 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 23 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 16 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 13 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 19 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 17 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 59 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 16 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 1 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 13 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 13 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 36 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 39 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 1 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 20 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 48 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 82 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 20 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 28 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 35 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 24 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 85 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 43 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 21 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 18 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 50 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 1 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 14 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 21 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 202 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 34 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 165 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 44 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 65 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 1 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 78 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 33 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 17 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 2 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 307 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 131 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 21 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 78 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 27 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+✓ 6454 parça oluşturuldu
+
+INFO:vector.embeddings:Loading embedding model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+INFO:vector.embeddings:Model loaded on cpu
+INFO:vector.embeddings:Embedding dimension: 384
+✓ Embedding'ler oluşturuldu
+
+ PDF'ler Markdown'a dönüştürülüyor... ━
+ Referanslar çıkarılıyor...           ━
+ Belgeler parçalanıyor...             ━
+ Embedding'ler oluşturuluyor...       ━
+ Vektör veritabanına indeksleniyor...  
+
+Hata: Storage folder 
+data/qdrant_storage is already accessed
+by another instance of Qdrant client. 
+If you require concurrent access, use 
+Qdrant server instead.
+ERROR:__main__:Indexing error
+Traceback (most recent call last):
+  File "/home/samil/anaconda3/lib/python3.10/site-packages/portalocker/portalocker.py", line 398, in lock
+    self.locker(fd, flags)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/samil/anaconda3/lib/python3.10/site-packages/qdrant_client/local/qdrant_local.py", line 133, in _load
+    portalocker.lock(
+  File "/home/samil/anaconda3/lib/python3.10/site-packages/portalocker/portalocker.py", line 441, in lock
+    _posix_locker_instance.lock(file, flags)
+  File "/home/samil/anaconda3/lib/python3.10/site-packages/portalocker/portalocker.py", line 401, in lock
+    raise exceptions.AlreadyLocked(
+portalocker.exceptions.AlreadyLocked: [Errno 11] Resource temporarily unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/media/samil/hdd/pythonfiles/itgm/mevzuat_project/scripts/index_documents.py", line 219, in <module>
+    main()
+  File "/media/samil/hdd/pythonfiles/itgm/mevzuat_project/scripts/index_documents.py", line 137, in main
+    vector_store = VectorStore(
+  File "/media/samil/hdd/pythonfiles/itgm/mevzuat_project/src/vector/vector_store.py", line 47, in __init__
+    self.client = QdrantClient(path=str(storage_path))
+  File "/home/samil/anaconda3/lib/python3.10/site-packages/qdrant_client/qdrant_client.py", line 130, in __init__
+    self._client = QdrantLocal(
+  File "/home/samil/anaconda3/lib/python3.10/site-packages/qdrant_client/local/qdrant_local.py", line 66, in __init__
+    self._load()
+  File "/home/samil/anaconda3/lib/python3.10/site-packages/qdrant_client/local/qdrant_local.py", line 138, in _load
+    raise RuntimeError(
+RuntimeError: Storage folder data/qdrant_storage is already accessed by another instance of Qdrant client. If you require concurrent access, use Qdrant server instead.
+[W1123 18:13:34.387275582 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

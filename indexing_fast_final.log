@@ -1,0 +1,697 @@
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+
+═══ Fast Indexing (Skip Markdown 
+Creation) ═══
+
+✓ Found 218 markdown files
+
+Initializing components...
+INFO:vector.embeddings:Loading embedding model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+INFO:vector.embeddings:Model loaded on cpu
+INFO:vector.embeddings:Embedding dimension: 384
+INFO:processing.reference_extractor:Extracted 26 references from 204005
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.reference_extractor:Extracted 14 references from kms.kaysis.gov.trHomeGoster41156
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.reference_extractor:Extracted 34 references from SENDİKALAR_VE_TOPLU_İŞ_SÖZLEŞMESİ_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 44 chunks from document
+INFO:processing.reference_extractor:Extracted 29 references from DİĞER_MALLARIN_TİCARETİNİN_DÜZENLENMESİ_HAKKINDA_KANUN
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 26 chunks from document
+INFO:processing.reference_extractor:Extracted 14 references from 41482
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.reference_extractor:Extracted 30 references from 95393
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.reference_extractor:Extracted 24 references from İŞ_SAĞLIĞI_VE_GÜVENLİĞİ_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 31 chunks from document
+INFO:processing.reference_extractor:Extracted 34 references from YARGILANMASI_HAKKINDA_KANUN
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.reference_extractor:Extracted 85 references from KAMU_İHALE_SÖZLEŞMELERİ_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 24 chunks from document
+INFO:processing.reference_extractor:Extracted 16 references from 41064
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.reference_extractor:Extracted 25 references from İHRACATTA_KOTA_VE_TARİFE_KONTENJANI_BELİRLENMESİ
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.reference_extractor:Extracted 10 references from kms.kaysis.gov.trHomeGoster44246
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 8 chunks from document
+INFO:processing.reference_extractor:Extracted 14 references from 185614
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.reference_extractor:Extracted 58 references from 177110
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 21 chunks from document
+INFO:processing.reference_extractor:Extracted 14 references from DİLEKÇE_HAKKININ_KULLANILMASINA_DAİR_KANUN
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 2 chunks from document
+INFO:processing.reference_extractor:Extracted 20 references from 44193
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.reference_extractor:Extracted 28 references from 190492
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 17 chunks from document
+INFO:processing.reference_extractor:Extracted 116 references from DEVLET_İHALE_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 34 chunks from document
+INFO:processing.reference_extractor:Extracted 42 references from TITLE_IV
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 88 chunks from document
+INFO:processing.reference_extractor:Extracted 99 references from 6669-_(6676-3)
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 23 chunks from document
+INFO:processing.reference_extractor:Extracted 18 references from 163547
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 16 chunks from document
+INFO:processing.reference_extractor:Extracted 31 references from 173073
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.reference_extractor:Extracted 7 references from 41319
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.reference_extractor:Extracted 12 references from kms.kaysis.gov.trHomeGoster41558
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.reference_extractor:Extracted 10 references from kms.kaysis.gov.trHomeGoster43996
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.reference_extractor:Extracted 30 references from ÖNLENMESİ_HAKKINDA_KANUN
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 8 chunks from document
+INFO:processing.reference_extractor:Extracted 47 references from Türki̇ye_İhracatçilar_Mecli̇si̇_Ve_İhracatçi_Bi̇rli̇kleri̇_İnsan_Kaynaklari
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 39 chunks from document
+INFO:processing.reference_extractor:Extracted 31 references from 35400
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.reference_extractor:Extracted 19 references from 142640
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 19 chunks from document
+INFO:processing.reference_extractor:Extracted 17 references from kms.kaysis.gov.trHomeGoster42310
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 13 chunks from document
+INFO:processing.reference_extractor:Extracted 18 references from 185611
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.reference_extractor:Extracted 158 references from KOOPERATİFLER_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 40 chunks from document
+INFO:processing.reference_extractor:Extracted 20 references from 44195
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.reference_extractor:Extracted 10 references from 184569
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 2 chunks from document
+INFO:processing.reference_extractor:Extracted 21 references from 185612
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 19 chunks from document
+INFO:processing.reference_extractor:Extracted 4 references from 58248
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 33 chunks from document
+INFO:processing.reference_extractor:Extracted 22 references from GÜMRÜK_İDARELERİ_TARAFINDAN_TAHSİL_EDİLEN_BAZI_KAMU_ALACAKLARININ_UZLAŞMA_USULÜ_İLE_TAHSİLİNE_İLİŞKİ
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.reference_extractor:Extracted 15 references from 95394
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.reference_extractor:Extracted 103 references from 42134
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 411 chunks from document
+INFO:processing.reference_extractor:Extracted 4 references from 24542
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.reference_extractor:Extracted 76 references from 37816
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 23 chunks from document
+INFO:processing.reference_extractor:Extracted 15 references from 5607_SAYILI_KAÇAKÇILIKLA_MÜCADELE_KANUNUNA_GÖRE
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 14 chunks from document
+INFO:processing.reference_extractor:Extracted 42 references from 132200
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 34 chunks from document
+INFO:processing.reference_extractor:Extracted 283 references from KAMU_MALÎ_YÖNETİMİ_VE_KONTROL_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 78 chunks from document
+INFO:processing.reference_extractor:Extracted 31 references from 180058
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 21 chunks from document
+INFO:processing.reference_extractor:Extracted 6 references from 83634
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 2 chunks from document
+INFO:processing.reference_extractor:Extracted 19 references from 163195
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 32 chunks from document
+INFO:processing.reference_extractor:Extracted 7 references from kms.kaysis.gov.trHomeGoster43577
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.reference_extractor:Extracted 65 references from İTHALATTA_HAKSIZ_REKABETİN_ÖNLENMESİ_HAKKINDA_YÖNETMELİK
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 23 chunks from document
+INFO:processing.reference_extractor:Extracted 34 references from ESNAF_VE_SANATKARLAR_MESLEK_KURULUŞLARININ_GENEL_KURUL
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.reference_extractor:Extracted 17 references from 40200
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.reference_extractor:Extracted 31 references from ELEKTRONİK_İMZA_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.reference_extractor:Extracted 43 references from 35377
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.reference_extractor:Extracted 16 references from 38702
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.reference_extractor:Extracted 21 references from 40707
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.reference_extractor:Extracted 26 references from kms.kaysis.gov.trHomeGoster35402
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.reference_extractor:Extracted 158 references from ODALAR_VE_BORSALAR_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 66 chunks from document
+INFO:processing.reference_extractor:Extracted 17 references from kms.kaysis.gov.trHomeGoster41559
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.reference_extractor:Extracted 88 references from 39273
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 307 chunks from document
+INFO:processing.reference_extractor:Extracted 18 references from İŞ_KANUNUNA_İLİŞKİN_ÇALIŞMA_SÜRELERİ_YÖNETMELİĞİ
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 2 chunks from document
+INFO:processing.reference_extractor:Extracted 10 references from 38569
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.reference_extractor:Extracted 62 references from 29029
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.reference_extractor:Extracted 118 references from SÖZLEŞME_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 35 chunks from document
+INFO:processing.reference_extractor:Extracted 7 references from 173025
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.reference_extractor:Extracted 16 references from 151354
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.reference_extractor:Extracted 21 references from HAKKINDA_KANUN
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 20 chunks from document
+INFO:processing.reference_extractor:Extracted 0 references from 191318
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 1 chunks from document
+INFO:processing.reference_extractor:Extracted 78 references from 186812
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 27 chunks from document
+INFO:processing.reference_extractor:Extracted 25 references from 75370
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.reference_extractor:Extracted 76 references from BİLGİ_EDİNME_HAKKI_KANUNUNUN_UYGULANMASINA
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 20 chunks from document
+INFO:processing.reference_extractor:Extracted 19 references from 147397
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 20 chunks from document
+INFO:processing.reference_extractor:Extracted 27 references from 159747
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 28 chunks from document
+INFO:processing.reference_extractor:Extracted 151 references from İDARİ_YARGILAMA_USULÜ_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 44 chunks from document
+INFO:processing.reference_extractor:Extracted 68 references from SERBEST_BÖLGELER_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 14 chunks from document
+INFO:processing.reference_extractor:Extracted 18 references from 129418
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 18 chunks from document
+INFO:processing.reference_extractor:Extracted 80 references from 163746
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 93 chunks from document
+INFO:processing.reference_extractor:Extracted 14 references from 186884
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 13 chunks from document
+INFO:processing.reference_extractor:Extracted 33 references from YOLSUZLUKLARLA_MÜCADELE_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 8 chunks from document
+INFO:processing.reference_extractor:Extracted 201 references from Kanun_Numarası
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 65 chunks from document
+INFO:processing.reference_extractor:Extracted 16 references from 170198
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.reference_extractor:Extracted 17 references from 72475
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.reference_extractor:Extracted 21 references from İŞ_KANUNUNA_İLİŞKİN_FAZLA_ÇALIŞMA_VE_FAZLA_SÜRELERLE
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.reference_extractor:Extracted 12 references from 44186
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 24 chunks from document
+INFO:processing.reference_extractor:Extracted 32 references from 2644_SAYILI_TAPU_KANUNUNUN_36_NCI_MADDESİ_KAPSAMINDAKİ_ŞİRKETLERİN_VE
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 13 chunks from document
+INFO:processing.reference_extractor:Extracted 16 references from 160894
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.reference_extractor:Extracted 6 references from TİCARİ_İŞLEMLERDE_TAŞINIR_REHNİ_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 10 chunks from document
+INFO:processing.reference_extractor:Extracted 12 references from İHRACAT_YÖNETMELİĞİ
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.reference_extractor:Extracted 34 references from İlgili_Kanunun_Tarihi
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.reference_extractor:Extracted 26 references from 163198
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.reference_extractor:Extracted 22 references from 155879
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.reference_extractor:Extracted 37 references from kms.kaysis.gov.trHomeGoster35380
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.reference_extractor:Extracted 17 references from 41396
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.reference_extractor:Extracted 61 references from 28322
+INFO:processing.text_chunker:Found 8 structural sections
+INFO:processing.text_chunker:Created 14 chunks from document
+INFO:processing.reference_extractor:Extracted 11 references from 183739
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.reference_extractor:Extracted 22 references from 184570
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 30 chunks from document
+INFO:processing.reference_extractor:Extracted 32 references from 74185
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 24 chunks from document
+INFO:processing.reference_extractor:Extracted 29 references from İTHALATTA_GÖZETİM_UYGULANMASI_YÖNETMELİĞİ
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.reference_extractor:Extracted 20 references from 43560
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 18 chunks from document
+INFO:processing.reference_extractor:Extracted 30 references from 5607_SAYILI_KAÇAKÇILIKLA_MÜCADELE_KANUNUNA_GÖRE_ELKONULAN_EŞYA_VE_ALIKONULAN
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 18 chunks from document
+INFO:processing.reference_extractor:Extracted 68 references from 43469
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 193 chunks from document
+INFO:processing.reference_extractor:Extracted 69 references from KABAHATLER_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 18 chunks from document
+INFO:processing.reference_extractor:Extracted 21 references from 173101
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.reference_extractor:Extracted 99 references from ESNAF_VE_SANATKÂRLAR_MESLEK_KURULUŞLARI_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 50 chunks from document
+INFO:processing.reference_extractor:Extracted 20 references from 202420
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.reference_extractor:Extracted 11 references from kms.kaysis.gov.trHomeGoster43592
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.reference_extractor:Extracted 19 references from GÜMRÜK_MÜSTEŞARLIĞI_GÜMRÜK_MÜFETTİŞ_YARDIMCILIĞI_İLE_GENEL
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 1 chunks from document
+INFO:processing.reference_extractor:Extracted 24 references from 151059
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.reference_extractor:Extracted 330 references from 31533
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 85 chunks from document
+INFO:processing.reference_extractor:Extracted 59 references from 41383
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 48 chunks from document
+INFO:processing.reference_extractor:Extracted 0 references from 191054
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 1 chunks from document
+INFO:processing.reference_extractor:Extracted 7 references from ÜRÜN_GÜVENLİĞİ_VE_TEKNİK_DÜZENLEMELER_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 21 chunks from document
+INFO:processing.reference_extractor:Extracted 15 references from 987
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.reference_extractor:Extracted 16 references from 46009
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 36 chunks from document
+INFO:processing.reference_extractor:Extracted 25 references from 203398
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 21 chunks from document
+INFO:processing.reference_extractor:Extracted 39 references from kms.kaysis.gov.trHomeGoster35736
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.reference_extractor:Extracted 25 references from 41400
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 20 chunks from document
+INFO:processing.reference_extractor:Extracted 112 references from 35037
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 49 chunks from document
+INFO:processing.reference_extractor:Extracted 50 references from Dayandığı_Kanunun_Tarihi__________________19.4.1990,___No__3628
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 14 chunks from document
+INFO:processing.reference_extractor:Extracted 11 references from 43561
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.reference_extractor:Extracted 19 references from 147142
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.reference_extractor:Extracted 240 references from KAMU_İHALE_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 82 chunks from document
+INFO:processing.reference_extractor:Extracted 31 references from TÜRK_TİCARET_KANUNUNUN_YÜRÜRLÜĞÜ_VE_UYGULAMA
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 13 chunks from document
+INFO:processing.reference_extractor:Extracted 14 references from 69560
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.reference_extractor:Extracted 9 references from 3959
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.reference_extractor:Extracted 22 references from 167038
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.reference_extractor:Extracted 8 references from GÜMRÜK_KANUNUNA_GÖRE_MÜLKİYETİN_KAMUYA_GEÇİRİLMESİ
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.reference_extractor:Extracted 1056 references from TÜRK_MEDENİ_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 165 chunks from document
+INFO:processing.reference_extractor:Extracted 11 references from 42936
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.reference_extractor:Extracted 20 references from 43993
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 16 chunks from document
+INFO:processing.reference_extractor:Extracted 0 references from Layout_1
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 1 chunks from document
+INFO:processing.reference_extractor:Extracted 27 references from 39240
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 53 chunks from document
+INFO:processing.reference_extractor:Extracted 31 references from 193465
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 18 chunks from document
+INFO:processing.reference_extractor:Extracted 18 references from 198729
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.reference_extractor:Extracted 12 references from 43559
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.reference_extractor:Extracted 62 references from 36451
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.reference_extractor:Extracted 2 references from 32485
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 8 chunks from document
+INFO:processing.reference_extractor:Extracted 8 references from kms.kaysis.gov.trHomeGoster43619
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.reference_extractor:Extracted 28 references from ASGARİ_ÜCRET_YÖNETMELİĞİ
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.reference_extractor:Extracted 36 references from kms.kaysis.gov.trHomeGoster35024
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.reference_extractor:Extracted 8 references from 5607_SAYILI_KAÇAKÇILIKLA_MÜCADELE_KANUNUNA_GÖRE_GÜMRÜK
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.reference_extractor:Extracted 35 references from DOĞRUDAN_YABANCI_YATIRIMLAR_KANUNU_UYGULAMA_YÖNETMELİĞİ
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 20 chunks from document
+INFO:processing.reference_extractor:Extracted 27 references from TÜRKİYE_ESNAF_VE_SANATKARLAR
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.reference_extractor:Extracted 1327 references from DEVLET_MEMURLARI_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 202 chunks from document
+INFO:processing.reference_extractor:Extracted 407 references from GÜMRÜK_KANUNU
+INFO:processing.text_chunker:Found 2 structural sections
+INFO:processing.text_chunker:Created 133 chunks from document
+INFO:processing.reference_extractor:Extracted 61 references from OYUNCAK_GÜVENLİĞİ_YÖNETMELİĞİ_TASLAĞI
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 39 chunks from document
+INFO:processing.reference_extractor:Extracted 0 references from 187722
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 1 chunks from document
+INFO:processing.reference_extractor:Extracted 15 references from 137671
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 17 chunks from document
+INFO:processing.reference_extractor:Extracted 9 references from 105398
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.reference_extractor:Extracted 27 references from 5607_SAYILI_KAÇAKÇILIKLA_MÜCADELE_KANUNUNA_GÖRE_ELKONULAN
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 13 chunks from document
+INFO:processing.reference_extractor:Extracted 20 references from kms.kaysis.gov.trHomeGoster42846
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.reference_extractor:Extracted 138 references from TÜRK_TİCARET_KANUNU
+INFO:processing.text_chunker:Found 5 structural sections
+INFO:processing.text_chunker:Created 421 chunks from document
+INFO:processing.reference_extractor:Extracted 74 references from PASAPORT_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 17 chunks from document
+INFO:processing.reference_extractor:Extracted 25 references from TEBLİGAT_KANUNUNUN_UYGULANMASINA_DAİR_YÖNETMELİK
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 21 chunks from document
+INFO:processing.reference_extractor:Extracted 38 references from TÜKETİCİNİN_KORUNMASI_HAKKINDA_KANUN
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 59 chunks from document
+INFO:processing.reference_extractor:Extracted 227 references from 143291
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 394 chunks from document
+INFO:processing.reference_extractor:Extracted 27 references from 42536
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 12 chunks from document
+INFO:processing.reference_extractor:Extracted 785 references from SİGORTASI_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 313 chunks from document
+INFO:processing.reference_extractor:Extracted 331 references from KÜTÜKLERİ_HAKKINDA_KANUN
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 106 chunks from document
+INFO:processing.reference_extractor:Extracted 9 references from 104990
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.reference_extractor:Extracted 39 references from TARIM_SATIŞ_KOOPERATİF_VE_BİRLİKLERİ_HAKKINDA_KANUN
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 14 chunks from document
+INFO:processing.reference_extractor:Extracted 22 references from PERAKENDE_TİCARETİN_DÜZENLENMESİ_HAKKINDA_KANUN
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 17 chunks from document
+INFO:processing.reference_extractor:Extracted 35 references from KAÇAKÇILIKLA_MÜCADELE_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 28 chunks from document
+INFO:processing.reference_extractor:Extracted 74 references from 36191
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.reference_extractor:Extracted 7 references from kms.kaysis.gov.trHomeGoster44231
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.reference_extractor:Extracted 15 references from 43596
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.reference_extractor:Extracted 24 references from 6502_SAYILI_TÜKETİCİNİN_KORUNMASI_HAKKINDA_KANUN_KAPSAMINDA
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 10 chunks from document
+INFO:processing.reference_extractor:Extracted 59 references from TARIM_KREDİ_KOOPERATİFLERİ_VE_BİRLİKLERİ_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 16 chunks from document
+INFO:processing.reference_extractor:Extracted 11 references from 41348
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.reference_extractor:Extracted 20 references from 95392
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 4 chunks from document
+INFO:processing.reference_extractor:Extracted 10 references from 44083
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.reference_extractor:Extracted 454 references from TÜRK_CEZA_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 131 chunks from document
+INFO:processing.reference_extractor:Extracted 147 references from SOSYAL_HİZMETLER_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 34 chunks from document
+INFO:processing.reference_extractor:Extracted 9 references from 191415
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 14 chunks from document
+INFO:processing.reference_extractor:Extracted 63 references from 37119
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 18 chunks from document
+INFO:processing.reference_extractor:Extracted 6 references from PİYASA_GÖZETİMİ_VE_DENETİMİ_FAALİYETLERİNDE_ÇALIŞACAK_DENETİM_ELEMANLARININ_GÖREVLENDİRİLMESİNDE_ESA
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 3 chunks from document
+INFO:processing.reference_extractor:Extracted 144 references from HARCIRAH_KANUNU
+INFO:processing.text_chunker:Found 9 structural sections
+INFO:processing.text_chunker:Created 45 chunks from document
+INFO:processing.reference_extractor:Extracted 27 references from 185613
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.reference_extractor:Extracted 13 references from 45258
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 36 chunks from document
+INFO:processing.reference_extractor:Extracted 9 references from 179205
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 40 chunks from document
+INFO:processing.reference_extractor:Extracted 30 references from 135730
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 16 chunks from document
+INFO:processing.reference_extractor:Extracted 37 references from Dayandığı_Kanunun_Tarihi
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 78 chunks from document
+INFO:processing.reference_extractor:Extracted 14 references from 167020
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.reference_extractor:Extracted 21 references from 179204
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 15 chunks from document
+INFO:processing.reference_extractor:Extracted 0 references from 191234
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 1 chunks from document
+INFO:processing.reference_extractor:Extracted 41 references from Dayandığı_Kanunun_Tarihi___________831950___No_5590
+INFO:processing.text_chunker:Found 4 structural sections
+INFO:processing.text_chunker:Created 9 chunks from document
+INFO:processing.reference_extractor:Extracted 82 references from untitled
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 42 chunks from document
+INFO:processing.reference_extractor:Extracted 51 references from Ek-1
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 43 chunks from document
+INFO:processing.reference_extractor:Extracted 38 references from İTHALATTA_KORUNMA_ÖNLEMLERİ_YÖNETMELİĞİ
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 8 chunks from document
+INFO:processing.reference_extractor:Extracted 14 references from GÜMRÜK_LABORATUVARLARININ_FAALİYETLERİ_HAKKINDA_YÖNETMELİK
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 13 chunks from document
+INFO:processing.reference_extractor:Extracted 13 references from 43994
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 8 chunks from document
+INFO:processing.reference_extractor:Extracted 52 references from 31991
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.reference_extractor:Extracted 8 references from KAMU_İDARELERİNİN_DENETİM_ELEMANLARINCA_YAPILACAK_TESPİTLER_HAKKINDA_YÖNETMELİK
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.reference_extractor:Extracted 13 references from 175794
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.reference_extractor:Extracted 6 references from 4458_SAYILI_GÜMRÜK_KANUNUNUN_BAZI_MADDELERİNİN_UYGULANMASI_HAKKINDA_KARAR
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 63 chunks from document
+INFO:processing.reference_extractor:Extracted 10 references from kms.kaysis.gov.trHomeGoster43575
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.reference_extractor:Extracted 58 references from 42395
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 45 chunks from document
+INFO:processing.reference_extractor:Extracted 18 references from 57387
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 10 chunks from document
+INFO:processing.reference_extractor:Extracted 16 references from 179202
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.reference_extractor:Extracted 19 references from UMUMİ_MAĞAZALAR_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.reference_extractor:Extracted 6 references from 190996
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 22 chunks from document
+INFO:processing.reference_extractor:Extracted 38 references from 193450
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 24 chunks from document
+INFO:processing.reference_extractor:Extracted 35 references from 41786
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 39 chunks from document
+INFO:processing.reference_extractor:Extracted 50 references from TARIM_ÜRÜNLERİ_LİSANSLI_DEPOCULUK_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 20 chunks from document
+INFO:processing.reference_extractor:Extracted 9 references from 43609
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+INFO:processing.reference_extractor:Extracted 26 references from DÜNYA_TİCARET_ÖRGÜTÜ_KURULUŞ_ANLAŞMASININ_EKİNDE_YER_ALAN
+INFO:processing.text_chunker:Found 9 structural sections
+INFO:processing.text_chunker:Created 13 chunks from document
+INFO:processing.reference_extractor:Extracted 16 references from 34900
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.reference_extractor:Extracted 10 references from 44198
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.reference_extractor:Extracted 20 references from Dayandığı_Kanunun_Tarihi__________________4.1.1961,__No__213
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 5 chunks from document
+INFO:processing.reference_extractor:Extracted 46 references from 31931
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.reference_extractor:Extracted 13 references from 161074
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 7 chunks from document
+INFO:processing.reference_extractor:Extracted 35 references from 42177
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 27 chunks from document
+INFO:processing.reference_extractor:Extracted 11 references from 187105
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 11 chunks from document
+INFO:processing.reference_extractor:Extracted 26 references from 143260
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 41 chunks from document
+INFO:processing.reference_extractor:Extracted 0 references from 159707
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 1 chunks from document
+INFO:processing.reference_extractor:Extracted 12 references from ULUSLARARASI_İŞGÜCÜ_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 16 chunks from document
+INFO:processing.reference_extractor:Extracted 93 references from TEBLİGAT_KANUNU
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 19 chunks from document
+INFO:processing.reference_extractor:Extracted 0 references from Para-Kredi_ve_Koordinasyon_Kurulundan
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 18 chunks from document
+INFO:processing.reference_extractor:Extracted 9 references from kms.kaysis.gov.trHomeGoster43734
+INFO:processing.text_chunker:Found 1 structural sections
+INFO:processing.text_chunker:Created 6 chunks from document
+
+✓ 6454 chunks created
+✓ 12287 references extracted
+
+Batches:   0%|          | 0/202 [00:00<?, ?it/s]Batches:   0%|          | 1/202 [00:13<43:58, 13.13s/it]Batches:   1%|          | 2/202 [00:18<29:15,  8.78s/it]Batches:   1%|▏         | 3/202 [00:23<23:25,  7.06s/it]Batches:   2%|▏         | 4/202 [00:28<20:29,  6.21s/it]Batches:   2%|▏         | 5/202 [00:33<18:50,  5.74s/it]Batches:   3%|▎         | 6/202 [00:38<18:09,  5.56s/it]Batches:   3%|▎         | 7/202 [00:43<17:31,  5.39s/it]Batches:   4%|▍         | 8/202 [00:49<17:12,  5.32s/it]Batches:   4%|▍         | 9/202 [00:53<16:28,  5.12s/it]Batches:   5%|▍         | 10/202 [00:58<15:57,  4.99s/it]Batches:   5%|▌         | 11/202 [01:03<15:42,  4.93s/it]Batches:   6%|▌         | 12/202 [01:07<15:22,  4.85s/it]Batches:   6%|▋         | 13/202 [01:12<15:15,  4.84s/it]Batches:   7%|▋         | 14/202 [01:18<16:02,  5.12s/it]Batches:   7%|▋         | 15/202 [01:25<17:52,  5.73s/it]Batches:   8%|▊         | 16/202 [01:30<16:45,  5.41s/it]Batches:   8%|▊         | 17/202 [01:35<16:03,  5.21s/it]Batches:   9%|▉         | 18/202 [01:40<16:26,  5.36s/it]Batches:   9%|▉         | 19/202 [01:46<17:03,  5.59s/it]Batches:  10%|▉         | 20/202 [01:52<16:46,  5.53s/it]Batches:  10%|█         | 21/202 [01:57<16:06,  5.34s/it]Batches:  11%|█         | 22/202 [02:01<15:28,  5.16s/it]Batches:  11%|█▏        | 23/202 [02:07<15:18,  5.13s/it]Batches:  12%|█▏        | 24/202 [02:11<15:03,  5.08s/it]Batches:  12%|█▏        | 25/202 [02:17<15:04,  5.11s/it]Batches:  13%|█▎        | 26/202 [02:22<14:50,  5.06s/it]Batches:  13%|█▎        | 27/202 [02:26<14:33,  4.99s/it]Batches:  14%|█▍        | 28/202 [02:31<14:24,  4.97s/it]Batches:  14%|█▍        | 29/202 [02:36<14:14,  4.94s/it]Batches:  15%|█▍        | 30/202 [02:41<14:06,  4.92s/it]Batches:  15%|█▌        | 31/202 [02:46<14:20,  5.03s/it]Batches:  16%|█▌        | 32/202 [02:52<14:20,  5.06s/it]Batches:  16%|█▋        | 33/202 [02:56<14:03,  4.99s/it]Batches:  17%|█▋        | 34/202 [03:01<13:52,  4.95s/it]Batches:  17%|█▋        | 35/202 [03:06<13:51,  4.98s/it]Batches:  18%|█▊        | 36/202 [03:11<13:45,  4.98s/it]Batches:  18%|█▊        | 37/202 [03:16<13:38,  4.96s/it]Batches:  19%|█▉        | 38/202 [03:21<13:27,  4.92s/it]Batches:  19%|█▉        | 39/202 [03:26<13:38,  5.02s/it]Batches:  20%|█▉        | 40/202 [03:31<13:31,  5.01s/it]Batches:  20%|██        | 41/202 [03:37<13:46,  5.13s/it]Batches:  21%|██        | 42/202 [03:42<13:29,  5.06s/it]Batches:  21%|██▏       | 43/202 [03:47<13:30,  5.10s/it]Batches:  22%|██▏       | 44/202 [03:53<14:40,  5.57s/it]Batches:  22%|██▏       | 45/202 [04:00<15:18,  5.85s/it]Batches:  23%|██▎       | 46/202 [04:05<14:41,  5.65s/it]Batches:  23%|██▎       | 47/202 [04:11<14:55,  5.78s/it]Batches:  24%|██▍       | 48/202 [04:17<14:41,  5.73s/it]Batches:  24%|██▍       | 49/202 [04:22<14:35,  5.72s/it]Batches:  25%|██▍       | 50/202 [04:28<14:35,  5.76s/it]Batches:  25%|██▌       | 51/202 [04:34<14:39,  5.82s/it]Batches:  26%|██▌       | 52/202 [04:40<14:29,  5.80s/it]Batches:  26%|██▌       | 53/202 [04:46<14:17,  5.75s/it]Batches:  27%|██▋       | 54/202 [04:51<14:00,  5.68s/it]Batches:  27%|██▋       | 55/202 [04:57<13:57,  5.70s/it]Batches:  28%|██▊       | 56/202 [05:04<14:34,  5.99s/it]Batches:  28%|██▊       | 57/202 [05:10<14:35,  6.04s/it]Batches:  29%|██▊       | 58/202 [05:16<14:42,  6.13s/it]Batches:  29%|██▉       | 59/202 [05:23<15:09,  6.36s/it]Batches:  30%|██▉       | 60/202 [05:35<19:08,  8.08s/it]Batches:  30%|███       | 61/202 [05:48<22:14,  9.47s/it]Batches:  31%|███       | 62/202 [06:00<24:12, 10.38s/it]Batches:  31%|███       | 63/202 [06:13<25:34, 11.04s/it]Batches:  32%|███▏      | 64/202 [06:26<26:42, 11.61s/it]Batches:  32%|███▏      | 65/202 [06:38<27:13, 11.92s/it]Batches:  33%|███▎      | 66/202 [06:50<26:48, 11.83s/it]Batches:  33%|███▎      | 67/202 [07:04<27:44, 12.33s/it]Batches:  34%|███▎      | 68/202 [07:16<27:45, 12.43s/it]Batches:  34%|███▍      | 69/202 [07:28<27:26, 12.38s/it]Batches:  35%|███▍      | 70/202 [07:42<28:01, 12.74s/it]Batches:  35%|███▌      | 71/202 [07:56<28:19, 12.98s/it]Batches:  36%|███▌      | 72/202 [08:10<28:59, 13.38s/it]Batches:  36%|███▌      | 73/202 [08:25<29:53, 13.90s/it]Batches:  37%|███▋      | 74/202 [08:38<28:52, 13.54s/it]Batches:  37%|███▋      | 75/202 [08:50<28:07, 13.29s/it]Batches:  38%|███▊      | 76/202 [09:04<27:51, 13.27s/it]Batches:  38%|███▊      | 77/202 [09:15<26:29, 12.72s/it]Batches:  39%|███▊      | 78/202 [09:25<24:35, 11.90s/it]Batches:  39%|███▉      | 79/202 [09:32<21:25, 10.45s/it]Batches:  40%|███▉      | 80/202 [09:40<19:22,  9.53s/it]Batches:  40%|████      | 81/202 [09:48<18:40,  9.26s/it]Batches:  41%|████      | 82/202 [09:56<17:40,  8.84s/it]Batches:  41%|████      | 83/202 [10:04<17:00,  8.58s/it]Batches:  42%|████▏     | 84/202 [10:12<16:15,  8.27s/it]Batches:  42%|████▏     | 85/202 [10:20<15:58,  8.19s/it]Batches:  43%|████▎     | 86/202 [10:28<15:49,  8.19s/it]Batches:  43%|████▎     | 87/202 [10:36<15:55,  8.31s/it]Batches:  44%|████▎     | 88/202 [10:46<16:24,  8.64s/it]Batches:  44%|████▍     | 89/202 [10:55<16:40,  8.86s/it]Batches:  45%|████▍     | 90/202 [11:04<16:26,  8.81s/it]Batches:  45%|████▌     | 91/202 [11:12<15:58,  8.64s/it]Batches:  46%|████▌     | 92/202 [11:21<16:12,  8.84s/it]Batches:  46%|████▌     | 93/202 [11:30<16:08,  8.88s/it]Batches:  47%|████▋     | 94/202 [11:39<16:07,  8.96s/it]Batches:  47%|████▋     | 95/202 [11:50<16:45,  9.39s/it]Batches:  48%|████▊     | 96/202 [11:59<16:16,  9.21s/it]Batches:  48%|████▊     | 97/202 [12:07<15:45,  9.00s/it]Batches:  49%|████▊     | 98/202 [12:17<15:47,  9.11s/it]Batches:  49%|████▉     | 99/202 [12:27<16:05,  9.37s/it]Batches:  50%|████▉     | 100/202 [12:36<15:53,  9.35s/it]Batches:  50%|█████     | 101/202 [12:45<15:35,  9.26s/it]Batches:  50%|█████     | 102/202 [12:53<15:05,  9.06s/it]Batches:  51%|█████     | 103/202 [13:03<15:11,  9.21s/it]Batches:  51%|█████▏    | 104/202 [13:13<15:21,  9.40s/it]Batches:  52%|█████▏    | 105/202 [13:22<14:58,  9.27s/it]Batches:  52%|█████▏    | 106/202 [13:31<14:41,  9.19s/it]Batches:  53%|█████▎    | 107/202 [13:40<14:29,  9.15s/it]Batches:  53%|█████▎    | 108/202 [13:49<14:20,  9.16s/it]Batches:  54%|█████▍    | 109/202 [13:59<14:36,  9.42s/it]Batches:  54%|█████▍    | 110/202 [14:08<14:18,  9.33s/it]Batches:  55%|█████▍    | 111/202 [14:17<13:56,  9.20s/it]Batches:  55%|█████▌    | 112/202 [14:27<14:08,  9.43s/it]Batches:  56%|█████▌    | 113/202 [14:35<13:25,  9.05s/it]Batches:  56%|█████▋    | 114/202 [14:44<13:00,  8.87s/it]Batches:  57%|█████▋    | 115/202 [14:52<12:31,  8.64s/it]Batches:  57%|█████▋    | 116/202 [15:01<12:25,  8.67s/it]Batches:  58%|█████▊    | 117/202 [15:09<12:22,  8.73s/it]Batches:  58%|█████▊    | 118/202 [15:19<12:30,  8.94s/it]Batches:  59%|█████▉    | 119/202 [15:29<12:45,  9.23s/it]Batches:  59%|█████▉    | 120/202 [15:37<12:08,  8.89s/it]Batches:  60%|█████▉    | 121/202 [15:46<12:16,  9.10s/it]Batches:  60%|██████    | 122/202 [15:56<12:26,  9.33s/it]Batches:  61%|██████    | 123/202 [16:05<12:12,  9.27s/it]Batches:  61%|██████▏   | 124/202 [16:15<12:06,  9.31s/it]Batches:  62%|██████▏   | 125/202 [16:24<11:44,  9.15s/it]Batches:  62%|██████▏   | 126/202 [16:34<11:54,  9.40s/it]Batches:  63%|██████▎   | 127/202 [16:43<11:37,  9.29s/it]Batches:  63%|██████▎   | 128/202 [16:52<11:21,  9.21s/it]Batches:  64%|██████▍   | 129/202 [17:01<11:11,  9.20s/it]Batches:  64%|██████▍   | 130/202 [17:10<10:57,  9.13s/it]Batches:  65%|██████▍   | 131/202 [17:20<11:08,  9.41s/it]Batches:  65%|██████▌   | 132/202 [17:29<10:47,  9.25s/it]Batches:  66%|██████▌   | 133/202 [17:38<10:33,  9.18s/it]Batches:  66%|██████▋   | 134/202 [17:47<10:19,  9.10s/it]Batches:  67%|██████▋   | 135/202 [17:56<10:12,  9.15s/it]Batches:  67%|██████▋   | 136/202 [18:05<09:53,  8.99s/it]Batches:  68%|██████▊   | 137/202 [18:13<09:29,  8.76s/it]Batches:  68%|██████▊   | 138/202 [18:22<09:29,  8.89s/it]Batches:  69%|██████▉   | 139/202 [18:31<09:21,  8.92s/it]Batches:  69%|██████▉   | 140/202 [18:40<09:06,  8.82s/it]Batches:  70%|██████▉   | 141/202 [18:48<08:49,  8.68s/it]Batches:  70%|███████   | 142/202 [18:58<09:03,  9.06s/it]Batches:  71%|███████   | 143/202 [19:06<08:43,  8.88s/it]Batches:  71%|███████▏  | 144/202 [19:15<08:35,  8.89s/it]Batches:  72%|███████▏  | 145/202 [19:24<08:24,  8.86s/it]Batches:  72%|███████▏  | 146/202 [19:32<07:59,  8.57s/it]Batches:  73%|███████▎  | 147/202 [19:41<07:58,  8.70s/it]Batches:  73%|███████▎  | 148/202 [19:49<07:47,  8.65s/it]Batches:  74%|███████▍  | 149/202 [19:59<07:46,  8.80s/it]Batches:  74%|███████▍  | 150/202 [20:09<07:56,  9.17s/it]Batches:  75%|███████▍  | 151/202 [20:17<07:31,  8.86s/it]Batches:  75%|███████▌  | 152/202 [20:26<07:26,  8.94s/it]Batches:  76%|███████▌  | 153/202 [20:35<07:16,  8.90s/it]Batches:  76%|███████▌  | 154/202 [20:45<07:26,  9.30s/it]Batches:  77%|███████▋  | 155/202 [20:54<07:19,  9.35s/it]Batches:  77%|███████▋  | 156/202 [21:03<06:55,  9.03s/it]Batches:  78%|███████▊  | 157/202 [21:12<06:45,  9.01s/it]Batches:  78%|███████▊  | 158/202 [21:22<06:53,  9.39s/it]Batches:  79%|███████▊  | 159/202 [21:31<06:38,  9.27s/it]Batches:  79%|███████▉  | 160/202 [21:40<06:22,  9.10s/it]Batches:  80%|███████▉  | 161/202 [21:49<06:16,  9.17s/it]Batches:  80%|████████  | 162/202 [21:59<06:18,  9.46s/it]Batches:  81%|████████  | 163/202 [22:09<06:10,  9.51s/it]Batches:  81%|████████  | 164/202 [22:17<05:51,  9.25s/it]Batches:  82%|████████▏ | 165/202 [22:27<05:46,  9.37s/it]Batches:  82%|████████▏ | 166/202 [22:36<05:29,  9.14s/it]Batches:  83%|████████▎ | 167/202 [22:45<05:18,  9.10s/it]Batches:  83%|████████▎ | 168/202 [22:55<05:18,  9.37s/it]Batches:  84%|████████▎ | 169/202 [23:03<05:02,  9.16s/it]Batches:  84%|████████▍ | 170/202 [23:13<04:56,  9.26s/it]Batches:  85%|████████▍ | 171/202 [23:22<04:45,  9.22s/it]Batches:  85%|████████▌ | 172/202 [23:32<04:48,  9.63s/it]Batches:  86%|████████▌ | 173/202 [23:41<04:30,  9.32s/it]Batches:  86%|████████▌ | 174/202 [23:50<04:17,  9.19s/it]Batches:  87%|████████▋ | 175/202 [23:58<03:58,  8.85s/it]Batches:  87%|████████▋ | 176/202 [24:07<03:53,  9.00s/it]Batches:  88%|████████▊ | 177/202 [24:16<03:44,  9.00s/it]Batches:  88%|████████▊ | 178/202 [24:25<03:36,  9.04s/it]Batches:  89%|████████▊ | 179/202 [24:34<03:23,  8.86s/it]Batches:  89%|████████▉ | 180/202 [24:42<03:12,  8.74s/it]Batches:  90%|████████▉ | 181/202 [24:51<03:04,  8.79s/it]Batches:  90%|█████████ | 182/202 [25:01<02:59,  8.98s/it]Batches:  91%|█████████ | 183/202 [25:09<02:49,  8.90s/it]Batches:  91%|█████████ | 184/202 [25:19<02:45,  9.22s/it]Batches:  92%|█████████▏| 185/202 [25:29<02:37,  9.27s/it]Batches:  92%|█████████▏| 186/202 [25:38<02:27,  9.23s/it]Batches:  93%|█████████▎| 187/202 [25:47<02:16,  9.11s/it]Batches:  93%|█████████▎| 188/202 [25:56<02:06,  9.03s/it]Batches:  94%|█████████▎| 189/202 [26:05<01:59,  9.22s/it]Batches:  94%|█████████▍| 190/202 [26:14<01:49,  9.13s/it]Batches:  95%|█████████▍| 191/202 [26:23<01:38,  8.95s/it]Batches:  95%|█████████▌| 192/202 [26:32<01:31,  9.16s/it]Batches:  96%|█████████▌| 193/202 [26:41<01:20,  8.92s/it]Batches:  96%|█████████▌| 194/202 [26:50<01:13,  9.13s/it]Batches:  97%|█████████▋| 195/202 [27:00<01:05,  9.32s/it]Batches:  97%|█████████▋| 196/202 [27:09<00:55,  9.19s/it]Batches:  98%|█████████▊| 197/202 [27:19<00:46,  9.33s/it]Batches:  98%|█████████▊| 198/202 [27:29<00:38,  9.51s/it]Batches:  99%|█████████▊| 199/202 [27:37<00:27,  9.05s/it]Batches:  99%|█████████▉| 200/202 [27:42<00:15,  7.91s/it]Batches: 100%|█████████▉| 201/202 [27:47<00:07,  7.18s/it]Batches: 100%|██████████| 202/202 [27:50<00:00,  5.71s/it]Batches: 100%|██████████| 202/202 [27:50<00:00,  8.27s/it]
+✓ Embeddings generated
+
+INFO:vector.vector_store:Using local Qdrant storage: data/qdrant_storage
+INFO:vector.vector_store:Created collection: legislation_chunks
+INFO:vector.vector_store:Added 6454 chunks to vector store
+✓ Indexed 6454 chunks
+
+INFO:graph.embedded_graph:Loaded graph with 45 nodes
+INFO:graph.embedded_graph:Cleared graph database
+ Extracting references...       ━
+ Chunking documents...          ━
+ Generating embeddings...       ━
+ Indexing to vector database... ━
+ Building knowledge graph...     
+ERROR:__main__:Indexing error
+Traceback (most recent call last):
+  File "/media/samil/hdd/pythonfiles/itgm/mevzuat_project/scripts/index_fast.py", line 172, in <module>
+    main()
+  File "/media/samil/hdd/pythonfiles/itgm/mevzuat_project/scripts/index_fast.py", line 148, in main
+    graph_builder.create_chunk_node(
+AttributeError: 'GraphBuilder' object has no attribute 'create_chunk_node'
+
+❌ Error: 'GraphBuilder' object 
+has no attribute 
+'create_chunk_node'
+[W1123 20:21:34.968340872 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

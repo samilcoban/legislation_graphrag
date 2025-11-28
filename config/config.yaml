@@ -1,0 +1,64 @@
+# GraphRAG Legislation System Configuration
+
+# Neo4j Graph Database (Embedded Mode)
+neo4j:
+  path: "data/neo4j_storage"  # Local file storage (no server needed)
+  database: "mevzuat"
+
+# Qdrant Vector Database (Local/Embedded Mode)
+qdrant:
+  path: "data/qdrant_storage"  # Local file storage (no server needed)
+  collection_name: "legislation_chunks"
+  vector_size: 384  # paraphrase-multilingual-MiniLM-L12-v2 dimension
+  distance: "Cosine"
+
+# Embedding Model
+embeddings:
+  model_name: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"  # Faster model
+  device: "cpu"  # Use CPU to avoid VRAM issues
+  batch_size: 32  # Can use larger batch with smaller model
+  max_length: 512
+  normalize_embeddings: true
+
+# LLM Configuration (Local Inference)
+llm:
+  model_path: "models/Turkish-Llama-8b-v0.1.Q4_K_M.gguf"  # Downloaded Turkish model
+  n_ctx: 4096  # Context window
+  n_gpu_layers: 15  # Offload ~50% of layers to GPU (fits in 4GB VRAM)
+  n_threads: 6  # Use 6 CPU threads (you have 6 cores)
+  temperature: 0.3  # Low for factual responses
+  top_p: 0.9
+  max_tokens: 1024  # Maximum response length
+  repeat_penalty: 1.1
+
+# Document Processing
+processing:
+  chunk_size: 512  # tokens
+  chunk_overlap: 128
+  min_chunk_size: 100
+  pdf_input_dir: "texts"  # Folder with 218 legislation PDFs
+  markdown_output_dir: "data/markdown"
+  
+# Reference Extraction Patterns (Turkish Legal References)
+references:
+  patterns:
+    - "\\d+\\s+sayılı\\s+(?:Kanun|kanun)"  # "5237 sayılı Kanun"
+    - "(?:madde|Madde)\\s+\\d+"  # "madde 15"
+    - "(?:fıkra|Fıkra)\\s+\\d+"  # "fıkra 2"
+    - "(?:bent|Bent)\\s+[a-z]\\)"  # "bent a)"
+    - "(?:Yönetmelik|yönetmelik)"
+    - "(?:Tüzük|tüzük)"
+
+# Retrieval Configuration
+retrieval:
+  vector_top_k: 20
+  graph_expansion_depth: 2
+  final_top_k: 5
+  min_similarity_score: 0.5
+  rerank: true
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/mevzuat.log"

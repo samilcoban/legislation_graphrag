@@ -1,0 +1,9 @@
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+Traceback (most recent call last):
+  File "/media/samil/hdd/pythonfiles/itgm/mevzuat_project/scripts/index_documents.py", line 22, in <module>
+    from vector.vector_store import VectorStore
+  File "/media/samil/hdd/pythonfiles/itgm/mevzuat_project/src/vector/__init__.py", line 3, in <module>
+    from .vector_store import VectorStore
+  File "/media/samil/hdd/pythonfiles/itgm/mevzuat_project/src/vector/vector_store.py", line 7, in <module>
+    from qdrant_client import QdrantClient
+ModuleNotFoundError: No module named 'qdrant_client'
