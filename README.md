@@ -60,23 +60,26 @@ A privacy-first GraphRAG (Graph Retrieval-Augmented Generation) system for answe
 - RAM: 8GB
 - GPU: Optional (CPU-only mode supported)
 
-**Recommended (Your Setup):**
-- CPU: Intel i7-8750H (6 cores, 12 threads) ✓
-- RAM: 31GB ✓
-- GPU: NVIDIA GTX 1650 (4GB VRAM) ✓
+**Tested Hardware:**
+- CPU: Intel i7-8750H (6 cores, 12 threads) 
+- RAM: 31GB
+- GPU: NVIDIA GTX 1650 (4GB VRAM)
 
 ## Installation
 
 ### 1. Clone and Setup Environment
 
 ```bash
-cd /media/samil/hdd/pythonfiles/itgm/mevzuat_project
+# Clone the repository
+git clone https://github.com/samilcoban/legislation_graphrag.git
+cd legislation_graphrag
 
-# Activate existing 'graph' conda environment
-conda activate graph
+# Create and activate conda environment
+conda create -n legislation_graphrag python=3.10
+conda activate legislation_graphrag
 
 # Install dependencies
-./setup.sh
+pip install -r requirements.txt
 ```
 
 ### 2. Setup Databases
@@ -87,7 +90,7 @@ conda activate graph
 docker run -d \
     --name neo4j \
     -p 7474:7474 -p 7687:7687 \
-    -e NEO4J_AUTH=neo4j/mevzuat2024 \
+    -e NEO4J_AUTH=neo4j/your_password \
     neo4j:latest
 
 # Access browser: http://localhost:7474
@@ -220,31 +223,6 @@ llm:
                      # 0 = CPU only
                      # 20-30 = Good for 4GB VRAM
                      # 40+ = For 8GB+ VRAM
-```
-
-## Project Structure
-
-```
-mevzuat_project/
-├── texts/                      # 218 legislation PDF files
-├── config/
-│   └── config.yaml            # System configuration
-├── src/
-│   ├── processing/            # PDF, chunking, references
-│   ├── graph/                 # Neo4j integration
-│   ├── vector/                # Qdrant, embeddings
-│   ├── retrieval/             # Hybrid retrieval
-│   ├── llm/                   # LLM interface, prompts
-│   ├── query_engine.py        # Main orchestration
-│   └── cli.py                 # Interactive interface
-├── scripts/
-│   ├── setup_databases.py     # Database health check
-│   └── index_documents.py     # Indexing pipeline
-├── data/
-│   └── markdown/              # Converted documents
-├── models/                    # LLM models (download separately)
-├── setup.sh                   # Dependency installation
-└── requirements.txt           # Python dependencies
 ```
 
 ## Privacy & Security
